@@ -752,3 +752,8 @@ html { scroll-padding-top: 96px; }
 .top.on-hero .nav a::after { background: #e6cf9f; }
 .prole { display: inline-flex; gap: 6px; margin: -4px 0 12px; padding: 5px 12px; border-radius: 999px; font-size: 13px; color: #c3c9d5; border: 1px solid rgba(201, 168, 106, 0.35); }
 .prole b { color: #f1dcae; font-weight: 600; }
+
+/* AI training: company names only */
+.ai-companies { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.ai-companies li { padding: 26px 24px; border-radius: 16px; background: #fff; border: 1px solid var(--ai-line); box-shadow: 0 20px 40px -34px rgba(13, 27, 46, 0.4); font: 600 19px/1.25 var(--display); color: var(--ai-ink); }
+@media (max-width: 760px) { .ai-companies { grid-template-columns: repeat(2, 1fr); gap: 10px; } .ai-companies li { padding: 18px 16px; font-size: 16px; } }

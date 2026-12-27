@@ -146,14 +146,7 @@ export const projects = [
   },
 ]
 
-export const aiWork = [
-  { demo: 'label', title: 'Data Trainer', org: 'SME Solutions, Inc.', year: '2026', text: 'Contract data training work, delivered through Deel on weekly cycles.' },
-  { demo: 'voice', title: 'Voice AI evaluation', org: 'RWS', year: '2026', text: 'Live speech-to-speech ELO evaluation of voice assistants. Certified Linguistic AI Trainer.' },
-  { demo: 'agent', title: 'Computer-use agent tasks', org: 'SuperAnnotate', year: '2026', text: 'Authoring realistic multi-app desktop tasks, recording full-screen traces and labelling sub-tasks and decision points.' },
-  { demo: 'video', title: 'Egocentric video', org: 'TELUS International', year: '2026', text: 'Annotation for first-person video data.' },
-  { demo: 'transcribe', title: 'Indonesian speech transcription', org: '', year: '2025–26', text: 'Spontaneous id-ID speech transcription with OneForma, Welocalize and SME Career.' },
-  { demo: 'rubric', title: 'UI design evaluation', org: 'Design Arena', year: '2026', text: 'Rubric-based assessment of generated interface designs.' },
-]
+export const aiCompanies = ['Mercor', 'LILT', 'SME Solutions, Inc.', 'RWS', 'SuperAnnotate', 'TELUS International', 'OneForma', 'Welocalize', 'SME Career']
 
 export const clinical = [
   { title: 'Advanced Nurse (Perawat Mahir) III/a', org: 'PICU', year: '2026 – now', text: 'Pediatric intensive care, infusion titration and device management for critically ill children.' },
@@ -166,7 +159,7 @@ export const skills = {
   Languages: ['Python', 'JavaScript', 'Swift', 'SQL', 'HTML & CSS'],
   Frameworks: ['React', 'React Native (Expo)', 'Next.js', 'FastAPI', 'Flask'],
   'Data & tools': ['pandas', 'PostgreSQL', 'Excel & Google Sheets', 'Tableau, Chart.js', 'Git & GitHub Pages'],
-  'Design & AI work': ['Figma, UI/UX', 'PWA, offline-first', 'Rubric evaluation', 'Video & speech labelling', 'Agent task authoring'],
+  'Design & AI work': ['Figma, UI/UX', 'PWA, offline-first', 'AI evaluation', 'Data annotation'],
 }
 
 export const education = [

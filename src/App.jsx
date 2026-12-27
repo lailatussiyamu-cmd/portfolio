@@ -116,7 +116,7 @@ function Count({ to, prefix = '', suffix = '' }) {
 
 const proof = [
   { to: 17, label: 'years in clinical nursing', sub: 'Internal medicine, ICU, PICU' },
-  { to: 3, suffix: '+', label: 'years in remote AI work', sub: 'Annotation, transcription, evaluation' },
+  { to: 3, suffix: '+', label: 'years in remote AI work', sub: 'International clients' },
   { to: 2400, prefix: '~', label: 'bacterial isolates analysed', sub: 'ICU antibiogram audit, 2025' },
   { to: 30, prefix: '25–', label: 'nurses per training intake', sub: 'PICU clinical instructor' },
 ]

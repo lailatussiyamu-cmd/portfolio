@@ -133,6 +133,13 @@ function Visual({ p }) {
           <Phone src={`${import.meta.env.BASE_URL}projects/pedidrip-mobile.jpg`} alt="PediDrip on a phone" />
         </div>
       )
+    case 'kalkulator':
+      return (
+        <div className="stage-pedi">
+          <Browser src={`${import.meta.env.BASE_URL}projects/kalkulator-picu-desktop.jpg`} url="lailatussiyamu-cmd.github.io/kalkulator-picu" alt="Kalkulator PICU on desktop with a fictitious example patient: weight, age, status and 20 calculation tools" />
+          <Phone src={`${import.meta.env.BASE_URL}projects/kalkulator-picu-mobile.jpg`} alt="Kalkulator PICU on a phone" />
+        </div>
+      )
     case 'stella':
       return <Tablet src={`${import.meta.env.BASE_URL}projects/stella-tablet.jpg`} alt="Stella communication board: picture categories, call-nurse button and yes / no / stop" />
     case 'synclinics':

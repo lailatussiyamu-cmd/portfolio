@@ -40,6 +40,20 @@ export const projects = [
     },
   },
   {
+    name: 'Kalkulator PICU',
+    group: 'Clinical tools', visual: 'kalkulator',
+    impact: [{ v: '20', l: 'bedside tools in one app' }, { v: '18', l: 'automated formula tests' }, { v: 'Offline', l: 'no patient data stored' }],
+    kind: 'Clinical tool · PWA',
+    color: '#f472a6',
+    blurb:
+      'PICU calculator for fluids and calories, fluid balance, GFR, endotracheal tube size, vital-sign zones, escalation, and pain, sedation and coma scores. A calculation aid for training; clinical decisions still follow the physician in charge and unit protocol.',
+    tags: ['JavaScript', 'PWA', 'Node test runner', 'GitHub Pages'],
+    links: [
+      { label: 'Live app', href: 'https://lailatussiyamu-cmd.github.io/kalkulator-picu/' },
+      { label: 'Code', href: 'https://github.com/lailatussiyamu-cmd/kalkulator-picu' },
+    ],
+  },
+  {
     name: 'SynClinics RSSA',
     group: 'Hospital systems & QI', visual: 'synclinics',
     impact: [{ v: '94.2%', l: 'patient satisfaction' }, { v: '95%', l: 'referring-hospital satisfaction' }],

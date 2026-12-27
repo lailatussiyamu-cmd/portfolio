@@ -187,7 +187,7 @@ export const education = [
 
 export const contacts = [
   { label: 'Email', value: 'lailatussiyamu@gmail.com', href: 'mailto:lailatussiyamu@gmail.com', copy: true },
-  { label: 'LinkedIn', value: '/in/lailatussiyamu', href: 'https://www.linkedin.com/in/lailatussiyamu' },
+  { label: 'LinkedIn', value: '/in/lailatussiyamunurrohmi', href: 'https://www.linkedin.com/in/lailatussiyamunurrohmi' },
   { label: 'GitHub', value: 'lailatussiyamu-cmd', href: 'https://github.com/lailatussiyamu-cmd' },
 ]
 
